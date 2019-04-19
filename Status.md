@@ -2,10 +2,9 @@
 
 > [![Travis CI](https://img.shields.io/travis/jaredhanson/chai-express-handler.svg?logo=travis&label=Travis%20CI)](https://travis-ci.org/jaredhanson/chai-express-handler)
 
-
 #### Coverage
 
-
+> [![Codecov](https://img.shields.io/codecov/c/github/jaredhanson/chai-express-handler.svg?label=Codecov)](https://codecov.io/gh/jaredhanson/chai-express-handler)  
 
 #### Dependencies
 
